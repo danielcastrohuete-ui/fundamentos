@@ -1,0 +1,43 @@
+package T03_cp;
+/*
+ * EJERCICIO 18: Simulador de cajero automático
+ *
+ * El programa parte de un saldo inicial de 500 euros. Muestra un menú en bucle
+ * hasta que el usuario elija la opción 4 (Salir):
+ *   1. Consultar saldo
+ *   2. Ingresar dinero (solo permite cantidades > 0; si no, "Cantidad inválida")
+ *   3. Retirar dinero (solo permite cantidades > 0 y <= saldo; si no, "Operación no permitida")
+ *   4. Salir
+ * Si introduce otra opción, muestra "Opción incorrecta".
+ *
+ * Ejemplo. Entradas: 1, 2, 150, 3, 700, 3, 200, 4
+ * Salida esperada (resumida):
+ *     Saldo actual: 500 €
+ *     Saldo actual: 650 €
+ *     Operación no permitida
+ *     Saldo actual: 450 €
+ *     Hasta pronto
+ *
+ * Cómo se evalúa (sobre 10):
+ *      2  Compila y repite el menú hasta pulsar 4
+ *      2  Usa switch (o if-else if) limpio para las opciones
+ *      3  Valida ingresos positivos y retiros sin dejar saldo negativo
+ *      2  Gestiona opciones fuera de 1..4
+ *      1  Muestra despedida al salir
+ *
+ * Criterios de evaluación de RA3 que trabaja: a, b, e, g
+ */
+import java.util.Scanner;
+
+public class Ejercicio18 {
+    public static void main(String[] args) {
+        System.out.println("Ejercicio 18");
+        Scanner sc = new Scanner(System.in);
+        int saldo = 500;
+        int opcion;
+
+        // TODO: implementa el bucle del menú y la gestión de saldo
+
+        sc.close();
+    }
+}
