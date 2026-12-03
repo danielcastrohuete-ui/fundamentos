@@ -39,10 +39,25 @@
  *
  * Criterios de evaluación de RA1 que trabaja: d, f, g
  */
+import java.util.Scanner;
 
 public class Ejercicio08 {
     public static void main(String[] args) {
         System.out.println("Ejercicio 8");
+        final double KELVIN_OFFSET = 273.15;
+        Scanner sc = new Scanner(System.in);
 
+        System.out.print("Introduce grados Celsius: ");
+        double celsius = sc.nextDouble();
+
+        // (9.0 / 5) con decimal, para que la fracción no se trunque a 1
+        double fahrenheit = celsius * 9.0 / 5 + 32;
+        double kelvin = celsius + KELVIN_OFFSET;
+
+        System.out.println("Celsius: " + celsius);
+        System.out.println("Fahrenheit: " + fahrenheit);
+        System.out.println("Kelvin: " + kelvin);
+
+        sc.close();
     }
 }
