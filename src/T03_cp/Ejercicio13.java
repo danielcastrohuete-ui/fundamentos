@@ -1,4 +1,5 @@
-package T03_cp;/*
+package T03_cp;
+/*
  * EJERCICIO 3: Suma de pares entre dos números
  *
  * Pide dos números enteros (inicio y fin). Calcula y muestra la suma de todos
@@ -36,7 +37,17 @@ public class Ejercicio13 {
         System.out.println("Introduce el fin:");
         int fin = sc.nextInt();
 
-        // TODO: valida el rango, recorre desde inicio hasta fin y suma los pares
+        if (inicio > fin){
+            System.out.println("Rango inválido");
+        } else {
+            int suma = 0;
+            for (int i = inicio; i <= fin; i++){
+                if (i % 2 == 0){
+                    suma += i;
+                }
+            }
+            System.out.println("Suma de pares: " + suma);
+        }
 
         sc.close();
     }
