@@ -57,11 +57,12 @@ public class Ejercicio04 {
         int a = 17;
         int b = 5;
 
-        // TODO: suma
-        // TODO: resta
-        // TODO: multiplicacion
-        // TODO: division entera
-        // TODO: division con decimales (piensa como hacer que no se pierdan)
-        // TODO: resto de la division
+        System.out.println("Suma: " + (a + b));
+        System.out.println("Resta: " + (a - b));
+        System.out.println("Multiplicacion: " + (a * b));
+        System.out.println("Division entera: " + (a / b));
+        // (double) convierte a para que la división sea decimal
+        System.out.println("Division real: " + ((double) a / b));
+        System.out.println("Resto: " + (a % b));
     }
 }
