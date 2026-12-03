@@ -26,9 +26,6 @@ public class MostrarFichaAlumno {
         double notaMedia;
         System.out.println("Introducir nota media: ");
         notaMedia = sc.nextDouble();
-        System.out.println("Ficha del alumno " + nombre);
-        System.out.println("Edad de " + nombre + ": " + edad);
-        System.out.println("Nota media de " + nombre + ": " + notaMedia);
 
         // TODO: pide el nombre completo con print y nextLine
 
@@ -37,7 +34,8 @@ public class MostrarFichaAlumno {
         // TODO: pide la nota media con nextDouble
 
         // TODO: muestra la ficha
-        
+        System.out.printf("Alumno: %s | Edad: %d | Media: %.2f%n", nombre, edad, notaMedia);
+
         System.out.println("Fin de la ficha");
 
         sc.close();
