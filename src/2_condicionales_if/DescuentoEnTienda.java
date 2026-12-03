@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 /*
  * EJERCICIO 6: Descuento en una tienda
  * Pide al usuario el importe de la compra (decimal) y si es socio o no
@@ -19,5 +21,29 @@
 public class DescuentoEnTienda {
     public static void main(String[] args) {
         // Escribe tu código aquí
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Introduce el importe de la compra:");
+        double importe = sc.nextDouble();
+        System.out.println("¿Eres socio? (s/n):");
+        char socio = sc.next().charAt(0);
+
+        int porcentaje;
+        if (importe > 100){
+            porcentaje = 15;
+        } else if (importe >= 50){
+            porcentaje = 10;
+        } else {
+            porcentaje = 0;
+        }
+        if (socio == 's' || socio == 'S'){
+            porcentaje += 5;
+        }
+
+        double descuento = importe * porcentaje / 100;
+        double total = importe - descuento;
+        System.out.printf("Importe original: %.2f €%n", importe);
+        System.out.printf("Descuento aplicado: %.2f €%n", descuento);
+        System.out.printf("Total a pagar: %.2f €%n", total);
+        sc.close();
     }
 }
