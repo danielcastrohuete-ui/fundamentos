@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 /*
  * EJERCICIO 11: Números primos hasta N
  * Pide al usuario un entero N mayor que 1 con Scanner.
@@ -10,5 +12,24 @@
 public class PrimosHastaN {
     public static void main(String[] args) {
         // Escribe tu código aquí
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Introduce N (mayor que 1): ");
+        int n = sc.nextInt();
+        int total = 0;
+        for (int candidato = 2; candidato <= n; candidato++){
+            boolean esPrimo = true;
+            for (int divisor = 2; divisor < candidato; divisor++){
+                if (candidato % divisor == 0){
+                    esPrimo = false;
+                }
+            }
+            if (esPrimo){
+                System.out.print(candidato + " ");
+                total++;
+            }
+        }
+        System.out.println();
+        System.out.println("Total: " + total + " primos");
+        sc.close();
     }
 }
