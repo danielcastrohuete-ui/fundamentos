@@ -50,8 +50,12 @@ public class Ejercicio10 {
         System.out.println("Introduce el número total de días:");
         int diasTotales = sc.nextInt();
 
-        // TODO: calcula años, meses y días con / y % (puedes usar una variable "diasRestantes" intermedia)
-        // TODO: muestra "Equivalencia: X años, Y meses y Z días"
+        int anios = diasTotales / DIAS_POR_ANIO;
+        int diasRestantes = diasTotales % DIAS_POR_ANIO;
+        int meses = diasRestantes / DIAS_POR_MES;
+        int dias = diasRestantes % DIAS_POR_MES;
+
+        System.out.println("Equivalencia: " + anios + " años, " + meses + " meses y " + dias + " días");
 
         sc.close();
     }
