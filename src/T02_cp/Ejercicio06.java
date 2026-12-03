@@ -55,7 +55,14 @@ public class Ejercicio06 {
         Scanner sc = new Scanner(System.in);
 
         System.out.println("Introduce tu nombre (una sola palabra):");
+        String nombre = sc.next();
+        System.out.println("Introduce tu edad:");
+        int edad = sc.nextInt();
 
+        System.out.println("Hola, " + nombre);
+        System.out.println("Edad: " + edad);
+        System.out.println("Edad el proximo cumple: " + (edad + 1));
+        System.out.println("Nacimiento aproximado: " + (ANIO_ACTUAL - edad));
 
         sc.close();
     }
