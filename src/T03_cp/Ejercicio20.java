@@ -37,7 +37,27 @@ public class Ejercicio20 {
         System.out.println("Introduce un entero mayor que 1:");
         int n = sc.nextInt();
 
-        // TODO: valida n > 1 y descompón en factores primos con el formato pedido
+        if (n <= 1){
+            System.out.println("Número inválido");
+        } else {
+            int original = n;
+            int divisor = 2;
+            boolean primero = true;
+            System.out.print(original + " = ");
+            while (n > 1){
+                if (n % divisor == 0){
+                    if (!primero){
+                        System.out.print(" x ");
+                    }
+                    System.out.print(divisor);
+                    primero = false;
+                    n = n / divisor;
+                } else {
+                    divisor++;
+                }
+            }
+            System.out.println();
+        }
 
         sc.close();
     }
