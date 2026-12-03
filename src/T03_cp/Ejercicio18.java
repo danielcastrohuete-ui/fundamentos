@@ -35,8 +35,47 @@ public class Ejercicio18 {
         Scanner sc = new Scanner(System.in);
         int saldo = 500;
         int opcion;
+        int cantidad;
 
-        // TODO: implementa el bucle del menú y la gestión de saldo
+        do {
+            System.out.println("1. Consultar saldo");
+            System.out.println("2. Ingresar dinero");
+            System.out.println("3. Retirar dinero");
+            System.out.println("4. Salir");
+            System.out.print("Elige una opción: ");
+            opcion = sc.nextInt();
+
+            switch (opcion) {
+                case 1:
+                    System.out.println("Saldo actual: " + saldo + " €");
+                    break;
+                case 2:
+                    System.out.print("Cantidad a ingresar: ");
+                    cantidad = sc.nextInt();
+                    if (cantidad > 0){
+                        saldo += cantidad;
+                        System.out.println("Saldo actual: " + saldo + " €");
+                    } else {
+                        System.out.println("Cantidad inválida");
+                    }
+                    break;
+                case 3:
+                    System.out.print("Cantidad a retirar: ");
+                    cantidad = sc.nextInt();
+                    if (cantidad > 0 && cantidad <= saldo){
+                        saldo -= cantidad;
+                        System.out.println("Saldo actual: " + saldo + " €");
+                    } else {
+                        System.out.println("Operación no permitida");
+                    }
+                    break;
+                case 4:
+                    System.out.println("Hasta pronto");
+                    break;
+                default:
+                    System.out.println("Opción incorrecta");
+            }
+        } while (opcion != 4);
 
         sc.close();
     }
