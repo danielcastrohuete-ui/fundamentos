@@ -12,7 +12,7 @@ public class MultiplosDeTresOCinco {
         // Escribe tu código aquí
         int multiplos = 0;
         int contador = 0;
-        for (int i = 1; i <= 1000; i++){
+        for (int i = 1; i < 1000; i++){
             if (i % 3 == 0 || i % 5 == 0){
                 multiplos += i;
                 contador++;
