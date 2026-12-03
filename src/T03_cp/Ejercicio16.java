@@ -33,8 +33,17 @@ public class Ejercicio16 {
         System.out.println("Introduce un número entero:");
         int numeroOriginal = sc.nextInt();
 
+        // Trabajo con el valor absoluto para que el signo no cuente como dígito
+        int numero = numeroOriginal < 0 ? -numeroOriginal : numeroOriginal;
+        int digitos = 0;
+        do {
+            digitos++;
+            numero = numero / 10;
+        } while (numero > 0);
+
         // TODO: calcula el número de dígitos dividiendo entre 10 en un bucle
         // TODO: muestra "El número X tiene Y dígitos"
+        System.out.println("El número " + numeroOriginal + " tiene " + digitos + " dígitos");
 
         sc.close();
     }
