@@ -1,5 +1,3 @@
-import java.util.Scanner;
-
 /*
  * EJERCICIO 2: Constantes y literales: precio con IVA
  *
@@ -44,19 +42,23 @@ import java.util.Scanner;
  *
  * Criterios de evaluación de RA1 que trabaja: e, f, g
  */
+import java.util.Scanner;
+
 public class Ejercicio02 {
     public static void main(String[] args) {
         System.out.println("Ejercicio 3");
-        Scanner sc = new Scanner(System.in);
-        double precio;
-        double iva = 0.21;
+        final double IVA = 0.21;
+        double precioBase = 200.0;
 
-        System.out.print("Introducir precio base: ");
-        precio = sc.nextDouble();
+        double importeIva = precioBase * IVA;
+        double precioFinal = precioBase + importeIva;
 
-        double precioFinal = Math.round((precio + (precio * iva)) * 100 / 100);
+        System.out.println("Precio base: " + precioBase);
+        System.out.println("IVA (21%): " + importeIva);
+        System.out.println("Precio final: " + precioFinal);
 
-        System.out.println(precioFinal + "€ ");
-        System.out.println(precioFinal + "€ ");
+        // IVA = 0.10;
+        // Error del compilador: "cannot assign a value to final variable IVA".
+        // Por eso el IVA se declara final y no puede cambiar durante el programa.
     }
 }
