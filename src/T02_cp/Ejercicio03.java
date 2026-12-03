@@ -58,11 +58,30 @@
  *
  * Criterios de evaluación de RA1 que trabaja: g
  */
+import java.util.Scanner;
 
 public class Ejercicio03 {
     public static void main(String[] args) {
         System.out.println("Ejercicio 03");
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Introduce un número entero positivo: ");
+        int numero = sc.nextInt();
+
+        boolean esPar = numero % 2 == 0;
+        boolean esMultiploDe3 = numero % 3 == 0;
+        boolean esMultiploDe5 = numero % 5 == 0;
+        boolean esMultiploDe15 = esMultiploDe3 && esMultiploDe5;
+        int ultimaCifra = numero % 10;
+        int sinUltimaCifra = numero / 10;
+
+        System.out.println("Es par: " + esPar);
+        System.out.println("Multiplo de 3: " + esMultiploDe3);
+        System.out.println("Multiplo de 5: " + esMultiploDe5);
+        System.out.println("Multiplo de 15: " + esMultiploDe15);
+        System.out.println("Ultima cifra: " + ultimaCifra);
+        System.out.println("Sin la ultima cifra: " + sinUltimaCifra);
 
         // TODO: lee el numero, calcula los cuatro booleanos, la ultima cifra y el numero sin la ultima cifra
+        sc.close();
     }
 }
