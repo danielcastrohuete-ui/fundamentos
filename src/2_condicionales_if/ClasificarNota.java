@@ -24,11 +24,19 @@ public class ClasificarNota {
         double nota;
         System.out.println("Introduce tu nota: ");
         nota = sc.nextDouble();
-        if (nota < 0 && nota > 10){
-
-
-        }else{
-            System.out.println("Introduce una nota válida");
+        if (nota < 0 || nota > 10){
+            System.out.println("Nota no válida");
+        } else if (nota < 5){
+            System.out.println("Suspenso");
+        } else if (nota < 7){
+            System.out.println("Aprobado");
+        } else if (nota < 9){
+            System.out.println("Notable");
+        } else {
+            System.out.println("Sobresaliente");
+            if (nota == 10){
+                System.out.println("¡Matrícula de honor posible!");
+            }
         }
     }
 }
