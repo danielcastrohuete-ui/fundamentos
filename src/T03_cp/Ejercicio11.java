@@ -41,8 +41,14 @@ public class Ejercicio11 {
         System.out.println("Introduce el inicio de la cuenta atrás:");
         int inicio = sc.nextInt();
 
-        // TODO: comprueba si es negativo; si no, haz un bucle for descendente hasta 0
-        // TODO: imprime "¡Despegue!" al terminar el bucle
+        if (inicio < 0){
+            System.out.println("Error: el número debe ser positivo");
+        } else {
+            for (int i = inicio; i >= 0; i--){
+                System.out.println(i);
+            }
+            System.out.println("¡Despegue!");
+        }
 
         sc.close();
     }
