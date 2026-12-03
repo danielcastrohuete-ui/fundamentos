@@ -33,17 +33,18 @@ public class Ejercicio15 {
         final int CENTINELA = -999;
         int temp;
         int total = 0;
-        int maxima;
-        int minima;
+        int maxima = 0;
+        int minima = 0;
         Scanner sc = new Scanner(System.in);
 
-        temp = sc.nextInt();
-        maxima = temp;
-        minima = temp;
-
         System.out.print("Introduce temperaturas (-999 para terminar):");
+        temp = sc.nextInt();
         // TODO: implementa la lectura con centinela y calcula total, máxima y mínima
-        while(temp != -999){
+        while (temp != CENTINELA){
+            if (total == 0){
+                maxima = temp;
+                minima = temp;
+            }
             total++;
             if (temp > maxima){
                 maxima = temp;
@@ -51,11 +52,12 @@ public class Ejercicio15 {
             if (temp < minima){
                 minima = temp;
             }
+            temp = sc.nextInt();
         }
         if (total == 0){
-            System.out.println("No se ha introducido ningún valor");
+            System.out.println("No se han introducido datos");
         }else{
-            System.out.printf("Total: %d | Máximo: %d | Mínimo: %d" , total, maxima, minima);
+            System.out.println("Total: " + total + " | Máxima: " + maxima + " | Mínima: " + minima);
         }
 
         sc.close();
