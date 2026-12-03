@@ -35,8 +35,20 @@ public class Ejercicio17 {
         System.out.println("Introduce un número:");
         int n = sc.nextInt();
 
+        boolean esPrimo = n > 1;
+        for (int divisor = 2; divisor < n; divisor++){
+            if (n % divisor == 0){
+                esPrimo = false;
+            }
+        }
+
         // TODO: usa una variable boolean esPrimo para determinar si n es primo
         // TODO: muestra "N es primo" o "N no es primo"
+        if (esPrimo){
+            System.out.println(n + " es primo");
+        } else {
+            System.out.println(n + " no es primo");
+        }
 
         sc.close();
     }
