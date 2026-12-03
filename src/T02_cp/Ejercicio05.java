@@ -26,10 +26,18 @@ public class Ejercicio05 {
         int b = 25;
         System.out.println("Antes: a = " + a + ", b = " + b);
 
-        // TODO: intercambia los valores con una variable auxiliar
+        // Con variable auxiliar: guardo a antes de sobrescribirla
+        int auxiliar = a;
+        a = b;
+        b = auxiliar;
         System.out.println("Despues: a = " + a + ", b = " + b);
 
-        // TODO (para nota): vuelve a intercambiarlos sin variable auxiliar
+        // Sin auxiliar, usando sumas y restas
+        // (Nota: "a = b; b = a;" no sirve porque al hacer a = b se pierde
+        //  el valor original de a, y b = a copia el mismo valor de nuevo.)
+        a = a + b;
+        b = a - b;
+        a = a - b;
         System.out.println("Otra vez: a = " + a + ", b = " + b);
     }
 }
