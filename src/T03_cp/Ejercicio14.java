@@ -38,7 +38,14 @@ public class Ejercicio14 {
 
         System.out.println("Introduce una nota (0-10):");
         // TODO: lee la nota repetidamente hasta que esté en [0, 10] contabilizando los fallos
+        nota = sc.nextInt();
+        while (nota < 0 || nota > 10){
+            fallos++;
+            System.out.println("Nota incorrecta. Inténtalo de nuevo:");
+            nota = sc.nextInt();
+        }
         // TODO: muestra "Nota válida: X (Intentos fallidos: Y)"
+        System.out.println("Nota válida: " + nota + " (Intentos fallidos: " + fallos + ")");
 
         sc.close();
     }
