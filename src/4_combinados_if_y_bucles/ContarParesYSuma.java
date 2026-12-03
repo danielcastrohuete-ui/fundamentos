@@ -26,12 +26,12 @@ public class ContarParesYSuma {
         }while(n <= 0);
 
         for (int i = 1; i <= n; i++){
-        if (i % 2 == 0){
-            pares++;
-            sumaPares += i;
+            if (i % 2 == 0){
+                pares++;
+                sumaPares += i;
             }
         }
-        System.out.println("Nº de pares: " + pares);
-        System.out.println("Suma de los pares: " + sumaPares);
+        System.out.println("Hay " + pares + " números pares entre 1 y " + n + ", y su suma es " + sumaPares + ".");
+        sc.close();
     }
 }
