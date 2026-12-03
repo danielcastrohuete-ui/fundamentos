@@ -43,7 +43,16 @@ public class Ejercicio01 {
         int edad = 19;
         double altura = 1.68;
         char inicial = 'L';
-        boolean mayorEdad;
+        boolean esMayorDeEdad = edad >= 18;
+        // Sin la L, el compilador da error: "integer number too large"
+        // porque 8100000000 no cabe en un int (límite 2147483647).
         long habitantes = 8100000000L;
+
+        System.out.println("Nombre: " + nombre);
+        System.out.println("Edad: " + edad);
+        System.out.println("Altura: " + altura);
+        System.out.println("Inicial del apellido: " + inicial);
+        System.out.println("Mayor de edad: " + esMayorDeEdad);
+        System.out.println("Habitantes del planeta: " + habitantes);
     }
 }
