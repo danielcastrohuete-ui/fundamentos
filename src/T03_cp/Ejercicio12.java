@@ -40,7 +40,12 @@ public class Ejercicio12 {
         System.out.println("Introduce un número:");
         int numero = sc.nextInt();
 
-        // TODO: bucle que imprima la multiplicación salvo si el índice es múltiplo de 5
+        for (int i = 1; i <= 10; i++){
+            if (i % 5 == 0){
+                continue;
+            }
+            System.out.println(numero + " x " + i + " = " + (numero * i));
+        }
 
         sc.close();
     }
