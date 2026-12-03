@@ -24,16 +24,16 @@ public class TablaMultiplicarConScanner {
         Scanner sc = new Scanner(System.in);
         System.out.print("Introducir número: ");
         int numero;
-        int resultado = 0;
+        int resultado;
         numero = sc.nextInt();
-        for(int i = 1; i <= 10 && resultado < 30; i++){
+        for (int i = 1; i <= 10; i++){
             resultado = numero * i;
-            if (resultado < 30){
-                System.out.println(numero + " x " + i + " = " + resultado);
+            if (resultado > 30){
+                System.out.println("La tabla se ha detenido al superar 30");
+                break;
             }
-            if (resultado >= 30 && i < 10){
-                System.out.println("Salida por resultado mayor a 30");
-            }
+            System.out.println(numero + " x " + i + " = " + resultado);
         }
+        sc.close();
     }
 }
