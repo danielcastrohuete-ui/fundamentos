@@ -44,9 +44,27 @@ public class Ejercicio19 {
         System.out.println("Introduce el límite superior:");
         int limite = sc.nextInt();
 
-        // TODO: valida limite > 1
-        // TODO: usa un bucle externo para probar cada número hasta limite
-        // TODO: usa un bucle interno para sumar sus divisores propios y comprueba si es perfecto
+        if (limite <= 1){
+            System.out.println("Límite inválido");
+        } else {
+            boolean encontrado = false;
+            System.out.println("Números perfectos hasta " + limite + ":");
+            for (int candidato = 2; candidato <= limite; candidato++){
+                int sumaDivisores = 0;
+                for (int divisor = 1; divisor < candidato; divisor++){
+                    if (candidato % divisor == 0){
+                        sumaDivisores += divisor;
+                    }
+                }
+                if (sumaDivisores == candidato){
+                    System.out.println(candidato);
+                    encontrado = true;
+                }
+            }
+            if (!encontrado){
+                System.out.println("No hay números perfectos en el rango");
+            }
+        }
 
         sc.close();
     }
