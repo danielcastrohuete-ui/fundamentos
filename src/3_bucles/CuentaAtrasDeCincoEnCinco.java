@@ -15,11 +15,12 @@ public class CuentaAtrasDeCincoEnCinco {
     public static void main(String[] args) {
         // Escribe tu código aquí
         for (int i = 50; i >= 0; i -= 5){
-        System.out.println(i);
-            if (i % 10 == 0 && i != 0){
-                System.out.println("Múltiplo de 10");
+            if (i % 10 == 0){
+                System.out.println(i + " (múltiplo de 10)");
+            } else {
+                System.out.println(i);
             }
         }
-        System.out.print("¡Despegue!");
+        System.out.println("¡Despegue!");
     }
 }
