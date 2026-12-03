@@ -48,7 +48,18 @@ public class Ejercicio07 {
         System.out.println("Ejercicio 7");
 
         Scanner sc = new Scanner(System.in);
+        double nota1 = sc.nextDouble();
+        double nota2 = sc.nextDouble();
+        double nota3 = sc.nextDouble();
 
+        double suma = nota1 + nota2 + nota3;
+        // nota1 + nota2 + nota3 / 3 está mal porque la división "/ 3" solo se
+        // aplica a nota3 (tiene más prioridad que la suma). Hay que sumar
+        // primero y dividir después, con paréntesis.
+        double media = (nota1 + nota2 + nota3) / 3;
+
+        System.out.println("Suma: " + suma);
+        System.out.println("Media: " + media);
 
         sc.close();
     }
